@@ -4,6 +4,13 @@ import Question from "./components/Question";
 
 function App() {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [answers, setAnswers] = useState(Array(questions.length).fill(null));
+
+  function handleSelect(optionIndex) {
+    const newAnswers = [...answers];
+    newAnswers[currentIndex] = optionIndex;
+    setAnswers(newAnswers);
+  }
 
   return (
     <main>
@@ -12,6 +19,8 @@ function App() {
         question={questions[currentIndex]}
         number={currentIndex + 1}
         total={questions.length}
+        selectedIndex={answers[currentIndex]}
+        onSelect={handleSelect}
       />
     </main>
   );
