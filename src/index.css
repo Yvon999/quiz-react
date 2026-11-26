@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+h1 {
+  text-align: center;
+  color: #4338ca;
+}
+
+h2 {
+  font-size: 1.3rem;
+}
+
+.progress {
+  color: #64748b;
+  font-weight: 600;
+}
+
+.options {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.options li {
+  margin-bottom: 0.6rem;
+}
+
+.option {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  text-align: left;
+  font-size: 1rem;
+  background: white;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.option:hover {
+  border-color: #6366f1;
+}
+
+.option.selected {
+  background: #e0e7ff;
+  border-color: #4338ca;
+  font-weight: 600;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.nav-btn {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #4338ca;
+  border-radius: 8px;
+  background: white;
+  color: #4338ca;
+  cursor: pointer;
+}
+
+.nav-btn.primary {
+  background: #4338ca;
+  color: white;
+}
+
+.nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.result {
+  text-align: center;
+}
+
+.score {
+  font-size: 1.6rem;
+  font-weight: 700;
+}

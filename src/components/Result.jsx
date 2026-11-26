@@ -1,11 +1,13 @@
 function Result({ score, total, onRestart }) {
   return (
-    <div>
+    <div className="result">
       <h2>Quiz terminé !</h2>
-      <p>
+      <p className="score">
         Votre score : {score} / {total}
       </p>
-      <button onClick={onRestart}>Recommencer</button>
+      <button className="nav-btn primary" onClick={onRestart}>
+        Recommencer
+      </button>
     </div>
   );
 }

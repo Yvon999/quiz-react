@@ -1,16 +1,16 @@
 function Question({ question, number, total, selectedIndex, onSelect }) {
   return (
     <div>
-      <p>Question {number} / {total}</p>
+      <p className="progress">Question {number} / {total}</p>
       <h2>{question.text}</h2>
-      <ul>
+      <ul className="options">
         {question.options.map((option, index) => (
           <li key={index}>
             <button
+              className={selectedIndex === index ? "option selected" : "option"}
               onClick={() => onSelect(index)}
-              style={{ fontWeight: selectedIndex === index ? "bold" : "normal" }}
             >
-              {selectedIndex === index ? "✔ " : ""}{option}
+              {option}
             </button>
           </li>
         ))}
