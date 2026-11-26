@@ -36,8 +36,10 @@ function App() {
   }
 
   function handleRestart() {
-    // à compléter à l'étape 8
-  }
+  setAnswers(Array(questions.length).fill(null));
+  setCurrentIndex(0);
+  setIsFinished(false);
+}
 
   return (
     <main>
